@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoWave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="welcome-page" class="page active ocean-bg">
+    <h1>EcoWave</h1>
+    <p>Guardians of the Ocean's Future!</p>
+    <button onclick="goToPhone()">Get Started</button>
+  </div>
+
+  <div id="phone-page" class="page">
+    <h2>Enter Phone Number</h2>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <button onclick="sendFakeOTP()">Send OTP</button>
+    <input type="text" id="otp" placeholder="Enter OTP" style="display: none;">
+    <button onclick="verifyFakeOTP()" style="display: none;">Verify</button>
+  </div>
+
+  <div id="signin-page" class="page">
+    <h2>Sign In</h2>
+    <input type="text" placeholder="Name" required>
+    <input type="number" placeholder="Age" required>
+    <button onclick="goToMain()">Submit</button>
+  </div>
+
+  <div id="main-page" class="page ocean-bg">
+    <button class="logout" onclick="logout()">Logout</button>
+    <h2>Add Your Progress</h2>
+    <div class="upload-section">
+      <label>Before Photo</label>
+      <input type="file" accept="image/*">
+      <label>After Photo</label>
+      <input type="file" accept="image/*">
+    </div>
+    <button onclick="goToSuccess()">Submit</button>
+  </div>
+
+  <div id="success-page" class="page ocean-bg">
+    <h2>Successfully Submitted</h2>
+    <p>Dear Ocean Guardian!</p>
+    <button onclick="goToMain()">Back to Main</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
